@@ -12,7 +12,7 @@ selectQuery.column(String column);
 ```
 To select multiple columns, just use the method multiple times, or to select all columns you can simply use "*".
 
-#### Add a where clause
+#### Where
 ```Java
 selectQuery.where(String expression);
 selectQuery.and(String expression); //Alias for .where()
