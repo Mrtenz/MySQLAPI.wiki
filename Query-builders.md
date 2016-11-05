@@ -1,5 +1,12 @@
 To make writing queries easier, you can use query builders, for some common tasks.
 
+The following query builders are available:
+* [SELECT query](#select-query)
+* [CREATE TABLE query](#create-table-query)
+* [INSERT query](#insert-query)
+* [UPDATE query](#update-query)
+* [DELETE query](#delete-query)
+
 ### SELECT query
 For the SELECT query, begin by creating a SelectQuery object:
 ```Java
