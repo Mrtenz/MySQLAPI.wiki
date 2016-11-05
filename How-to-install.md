@@ -14,7 +14,7 @@ You can install MySQLAPI to your Java project in two ways. The first way is to a
         <dependency>
             <groupId>me.mrten</groupId>
             <artifactId>MySQLAPI</artifactId>
-            <version>1.0</version>
+            <version>1.1</version>
         </dependency>
         ...
     </dependencies>
